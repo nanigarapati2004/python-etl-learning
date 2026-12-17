@@ -1,0 +1,5 @@
+order_id,customer,city,amount
+101,Ravi,Hyderabad,2500.0
+102,Priya,unknown,4000.0
+104,Kiran,Hyderabad,0.0
+105,Sneha,Chennai,3200.0

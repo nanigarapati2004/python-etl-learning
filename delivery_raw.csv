@@ -1,0 +1,8 @@
+order_id,restaurant,city,amount,status
+501,Mehfil,Hyderabad,450.0,Delivered
+502,Bawarchi,Hyderabad,,Delivered
+502,Bawarchi,Hyderabad,,Delivered
+503,Truffles,Bengaluru,600.0,Delivered
+504,Mehfil,Hyderabad,850.0,Cancelled
+505,Truffles,Bengaluru,900.0,Delivered
+506,,Chennai,500.0,Delivered

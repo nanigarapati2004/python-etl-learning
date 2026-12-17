@@ -1,0 +1,37 @@
+[
+    {
+        "id": 1,
+        "name": "Ravi",
+        "role": "Data Engineer",
+        "active": true,
+        "salary": 80000
+    },
+    {
+        "id": 2,
+        "name": "Priya",
+        "role": "QA Tester",
+        "active": false,
+        "salary": 45000
+    },
+    {
+        "id": 3,
+        "name": "Kiran",
+        "role": "Data Engineer",
+        "active": true,
+        "salary": 95000
+    },
+    {
+        "id": 4,
+        "name": "Sneha",
+        "role": "Backend Dev",
+        "active": true,
+        "salary": 70000
+    },
+    {
+        "id": 5,
+        "name": "Ajay",
+        "role": "Data Engineer",
+        "active": false,
+        "salary": 60000
+    }
+]

@@ -1,0 +1,18 @@
+[
+    {
+        "id": 1,
+        "name": "Ravi",
+        "role": "Data Engineer",
+        "active": true,
+        "salary": 80000,
+        "bonus": 8000.0
+    },
+    {
+        "id": 3,
+        "name": "Kiran",
+        "role": "Data Engineer",
+        "active": true,
+        "salary": 95000,
+        "bonus": 9500.0
+    }
+]

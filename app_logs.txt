@@ -1,0 +1,5 @@
+INFO: User 101 logged in
+ERROR: Payment failed for order 501
+INFO: Product viewed
+ERROR: Database timeout
+WARNING: High memory usage
