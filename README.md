@@ -12,4 +12,4 @@ Hands-on practice scripts for building local ETL pipelines as part of my Big Dat
 ## Next Steps
 - Python (`datetime`, `logging`, `os`, basic OOP)
 - SQL Window Functions & CTEs
-- PySpark, Databricks, and AWS S3 pipelines
+- PySpark, Databricks, and AWS S3 pipelines:
