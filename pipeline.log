@@ -1,0 +1,16 @@
+2026-12-20 17:38:34,190 | DEBUG | debug msg
+2026-12-20 17:38:34,190 | INFO | info msg
+2026-12-20 17:38:34,190 | WARNING | warning msg
+2026-12-20 17:38:34,190 | ERROR | error msg
+2026-12-20 17:40:03,163 | INFO | info msg
+2026-12-20 17:40:03,165 | WARNING | warning msg
+2026-12-20 17:40:03,165 | ERROR | error msg
+2026-12-20 17:52:11,314 | INFO | info msg
+2026-12-20 17:52:11,315 | WARNING | warning msg
+2026-12-20 17:52:11,315 | ERROR | error msg
+2026-12-20 17:54:54,987 | ERROR | Debugging
+Traceback (most recent call last):
+  File "C:\Users\srika\IdeaProjects\python learning\logging_practice.py", line 13, in <module>
+    int("srikanth")
+ValueError: invalid literal for int() with base 10: 'srikanth'
+2026-12-20 17:54:54,988 | INFO | ...

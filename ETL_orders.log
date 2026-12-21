@@ -1,0 +1,10 @@
+2026-12-21 22:28:38,409 | INFO | 6 raw records are there
+2026-12-21 22:28:38,409 | WARNING | order 102 invalid negative/zero amount
+2026-12-21 22:28:38,409 | ERROR | order 103 is invalid amount
+Traceback (most recent call last):
+  File "C:\Users\srika\IdeaProjects\python learning\mini_etl_logging.py", line 39, in <module>
+    amount = int(order["amount"])
+ValueError: invalid literal for int() with base 10: 'N/A'
+2026-12-21 22:28:38,410 | WARNING | order 104 customer missing
+2026-12-21 22:28:38,410 | WARNING | order 106 amount missing
+2026-12-21 22:28:38,410 | INFO | Summary -> valid: 2, warnings: 3, errors: 1
